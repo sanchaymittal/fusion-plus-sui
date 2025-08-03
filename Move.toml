@@ -1,0 +1,12 @@
+[package]
+name = "fusion-plus-sui"
+version = "0.0.0"
+edition = "2024.beta"
+
+[addresses]
+fusion_plus_sui = "0x0"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/mainnet" }
+
+[dev-dependencies]
